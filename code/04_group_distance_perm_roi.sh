@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH --job-name=group_distance_perm
+#SBATCH --job-name=group_distance_perm_roi
 #SBATCH --output=../logs/group_distance_%j.out
 #SBATCH --error=../logs/group_distance_%j.err
 #SBATCH --array=0
@@ -7,7 +7,7 @@
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=4
 #SBATCH --mem=128G
-#SBATCH --time=15:00:00
+#SBATCH --time=24:00:00
 #SBATCH --mail-type=FAIL,END
 #SBATCH --mail-user=yibei@mit.edu
 
@@ -23,4 +23,4 @@ n_parcel=${n_parcels[$SLURM_ARRAY_TASK_ID]}
 
 echo "n_parcel: $n_parcel"
 
-python 04_group_distance_perm.py $n_parcel
+python 04_group_distance_perm_roi.py $n_parcel

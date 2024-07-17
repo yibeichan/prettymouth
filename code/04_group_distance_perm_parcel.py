@@ -69,6 +69,7 @@ def permute_and_compute_distances(group1_tsISC, group2_tsISC, n_permutations=100
     total_subjects = group1_tsISC.shape[0] + group2_tsISC.shape[0]
     group_size = group1_tsISC.shape[0]
     all_tsISC = np.concatenate((group1_tsISC, group2_tsISC), axis=0, dtype=np.float32)
+    # all_tsISC shape (38, 400, 400, 475)
     n_parcel = group1_tsISC.shape[1]
 
     group1_avg = np.mean(group1_tsISC, axis=0, dtype=np.float32)
