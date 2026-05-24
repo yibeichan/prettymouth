@@ -9,8 +9,11 @@ url: "https://github.com/yibeichan/prettymouth"
 license: MIT
 identifiers:
   - type: doi
-    value: "10.1162/IMAG.a.1116"
-    description: "Paper of record (Imaging Neuroscience, 2026)."
+    value: "10.5281/zenodo.20369772"
+    description: "Concept DOI for the code archive on Zenodo (resolves to the latest version)."
+  - type: doi
+    value: "10.5281/zenodo.20369773"
+    description: "Version DOI for v1.0-published (snapshot used in the paper of record)."
 keywords:
   - fMRI
   - naturalistic-stimuli

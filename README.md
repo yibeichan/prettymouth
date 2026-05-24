@@ -21,7 +21,7 @@ coupling between brain-state occupancy and stimulus content.
 |---|---|
 | Raw fMRI (source dataset) | Hasson-lab `narratives` via DataLad: <https://datasets.datalad.org/?dir=/labs/hasson/narratives> |
 | Derived outputs (HMM fits, clusters, GLMM results) | OSF — *DOI added at archive time* |
-| Code (this repo, frozen) | Tag [`v1.0-published`](https://github.com/yibeichan/prettymouth/releases/tag/v1.0-published); Zenodo archive: [![DOI](https://zenodo.org/badge/817865145.svg)](https://zenodo.org/badge/latestdoi/817865145) |
+| Code (this repo, frozen) | Tag [`v1.0-published`](https://github.com/yibeichan/prettymouth/releases/tag/v1.0-published) — Zenodo concept DOI [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20369772.svg)](https://doi.org/10.5281/zenodo.20369772) (cite this), latest version [![DOI](https://zenodo.org/badge/817865145.svg)](https://zenodo.org/badge/latestdoi/817865145) (auto-updates) |
 
 ## Repository layout
 
@@ -52,11 +52,13 @@ conventions used throughout.
 
 ## Citation
 
-If you use this code, please cite the paper above (doi: [10.1162/IMAG.a.1116](https://doi.org/10.1162/IMAG.a.1116)) and the source dataset:
+If you use this code, please cite the paper above (doi: [10.1162/IMAG.a.1116](https://doi.org/10.1162/IMAG.a.1116)), the source dataset, and the code archive:
 
 > Nastase SA, Liu Y-F, Hillman H, Zadbood A, Hasson U, et al. (2021).
 > *The "Narratives" fMRI dataset for evaluating models of naturalistic
 > language comprehension.* Scientific Data 8: 250.
+
+Code archive — Zenodo concept DOI: [10.5281/zenodo.20369772](https://doi.org/10.5281/zenodo.20369772) (cite this; resolves to the most recent version). The v1.0-published snapshot used in the paper has version DOI [10.5281/zenodo.20369773](https://doi.org/10.5281/zenodo.20369773). Machine-readable metadata is in [`CITATION.cff`](CITATION.cff).
 
 <!-- TREE_END -->
 <!-- TREE_END -->
