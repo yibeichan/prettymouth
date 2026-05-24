@@ -58,29 +58,34 @@ If you use this code, please cite the paper above (doi: [10.1162/IMAG.a.1116](ht
 > *The "Narratives" fMRI dataset for evaluating models of naturalistic
 > language comprehension.* Scientific Data 8: 250.
 
+<!-- TREE_END -->
 <!-- TREE_START -->
 ```
 .
+├── AGENTS.md
 ├── README.md
 ├── TREE.md
+├── docs
+│   ├── consensus_pattern_audit.md
+│   └── glmm_three_scope_design.md
 ├── environment.yml
 ├── generate_tree.sh
 ├── notebooks
-│   ├── RR_figure5_supplement.ipynb
-│   ├── behav.ipynb
-│   ├── figure1.ipynb
-│   ├── figure2.ipynb
-│   ├── figure3.ipynb
-│   ├── figure4.ipynb
-│   ├── figure4_RR.ipynb
-│   └── figure5.ipynb
+│   ├── RR_figure5_supplement.ipynb
+│   ├── behav.ipynb
+│   ├── figure1.ipynb
+│   ├── figure2.ipynb
+│   ├── figure3.ipynb
+│   ├── figure4.ipynb
+│   ├── figure4_RR.ipynb
+│   └── figure5.ipynb
 ├── results
-│   ├── behavioral_content_analysis.md
-│   ├── behavioral_content_analysis_supplement.md
-│   ├── cluster1_combined_2states_deviation_th080.md
-│   ├── cluster2_combined_7states_deviation_th080.md
-│   ├── cluster3_combined_2states_deviation_th080.md
-│   └── cluster4_combined_6states_deviation_th080.md
+│   ├── behavioral_content_analysis.md
+│   ├── behavioral_content_analysis_supplement.md
+│   ├── cluster1_combined_2states_deviation_th080.md
+│   ├── cluster2_combined_7states_deviation_th080.md
+│   ├── cluster3_combined_2states_deviation_th080.md
+│   └── cluster4_combined_6states_deviation_th080.md
 └── script
     ├── 01_postproc.py
     ├── 01_postproc.sh
@@ -94,6 +99,8 @@ If you use this code, please cite the paper above (doi: [10.1162/IMAG.a.1116](ht
     ├── 07_RR_cluster_viz.py
     ├── 07_RR_correlation.py
     ├── 07_RR_individual_states.py
+    ├── 07_RR_summarize_consensus.py
+    ├── 07_RR_test_plot.py
     ├── 07_extract_cluster_data.py
     ├── 07_map_cluster2stateseq.py
     ├── 08_behav_proc.py
@@ -112,6 +119,6 @@ If you use this code, please cite the paper above (doi: [10.1162/IMAG.a.1116](ht
         ├── pattern_cluster.py
         └── result2md.py
 
-5 directories, 46 files
+6 directories, 51 files
 ```
 <!-- TREE_END -->

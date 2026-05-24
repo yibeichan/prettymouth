@@ -1,7 +1,11 @@
 ```
 .
+├── AGENTS.md
 ├── README.md
 ├── TREE.md
+├── docs
+│   ├── consensus_pattern_audit.md
+│   └── glmm_three_scope_design.md
 ├── environment.yml
 ├── generate_tree.sh
 ├── notebooks
@@ -33,6 +37,8 @@
     ├── 07_RR_cluster_viz.py
     ├── 07_RR_correlation.py
     ├── 07_RR_individual_states.py
+    ├── 07_RR_summarize_consensus.py
+    ├── 07_RR_test_plot.py
     ├── 07_extract_cluster_data.py
     ├── 07_map_cluster2stateseq.py
     ├── 08_behav_proc.py
@@ -51,5 +57,5 @@
         ├── pattern_cluster.py
         └── result2md.py
 
-5 directories, 46 files
+6 directories, 51 files
 ```
