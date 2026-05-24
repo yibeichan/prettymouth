@@ -6,6 +6,7 @@ version: "1.0.0"
 date-released: "2026-05-24"
 repository-code: "https://github.com/yibeichan/prettymouth"
 url: "https://github.com/yibeichan/prettymouth"
+license: MIT
 identifiers:
   - type: doi
     value: "10.1162/IMAG.a.1116"
