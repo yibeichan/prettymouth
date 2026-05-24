@@ -21,7 +21,7 @@ coupling between brain-state occupancy and stimulus content.
 |---|---|
 | Raw fMRI (source dataset) | Hasson-lab `narratives` via DataLad: <https://datasets.datalad.org/?dir=/labs/hasson/narratives> |
 | Derived outputs (HMM fits, clusters, GLMM results) | OSF — *DOI added at archive time* |
-| Code (this repo, frozen) | Tag `v1.0-paper-final`; Zenodo archive — *DOI added at archive time* |
+| Code (this repo, frozen) | Tag [`v1.0-published`](https://github.com/yibeichan/prettymouth/releases/tag/v1.0-published); Zenodo archive: [![DOI](https://zenodo.org/badge/817865145.svg)](https://zenodo.org/badge/latestdoi/817865145) |
 
 ## Repository layout
 

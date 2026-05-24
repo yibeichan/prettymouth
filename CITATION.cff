@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper listed under `preferred-citation` below."
+title: "prettymouth — analysis code for 'Context modulates brain state dynamics and behavioral responses during narrative comprehension'"
+type: software
+version: "1.0.0"
+date-released: "2026-05-24"
+repository-code: "https://github.com/yibeichan/prettymouth"
+url: "https://github.com/yibeichan/prettymouth"
+identifiers:
+  - type: doi
+    value: "10.1162/IMAG.a.1116"
+    description: "Paper of record (Imaging Neuroscience, 2026)."
+keywords:
+  - fMRI
+  - naturalistic-stimuli
+  - hidden-markov-model
+  - brain-states
+  - narrative-comprehension
+  - bayesian-glmm
+authors:
+  - family-names: Chen
+    given-names: Yibei
+    affiliation: "Massachusetts Institute of Technology"
+    email: "yibei@mit.edu"
+  - family-names: Zada
+    given-names: Zaid
+  - family-names: Nastase
+    given-names: "Samuel A."
+  - family-names: Ashby
+    given-names: "F. Gregory"
+  - family-names: Ghosh
+    given-names: "Satrajit S."
+    affiliation: "Massachusetts Institute of Technology"
+preferred-citation:
+  type: article
+  title: "Context modulates brain state dynamics and behavioral responses during narrative comprehension"
+  journal: "Imaging Neuroscience"
+  year: 2026
+  volume: 4
+  doi: "10.1162/IMAG.a.1116"
+  url: "https://doi.org/10.1162/IMAG.a.1116"
+  authors:
+    - family-names: Chen
+      given-names: Yibei
+    - family-names: Zada
+      given-names: Zaid
+    - family-names: Nastase
+      given-names: "Samuel A."
+    - family-names: Ashby
+      given-names: "F. Gregory"
+    - family-names: Ghosh
+      given-names: "Satrajit S."
