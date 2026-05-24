@@ -1,6 +1,8 @@
 ```
 .
 ├── AGENTS.md
+├── CITATION.cff
+├── LICENSE
 ├── README.md
 ├── TREE.md
 ├── docs
@@ -57,5 +59,5 @@
         ├── pattern_cluster.py
         └── result2md.py
 
-6 directories, 51 files
+6 directories, 53 files
 ```

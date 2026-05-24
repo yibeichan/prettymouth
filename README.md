@@ -59,10 +59,13 @@ If you use this code, please cite the paper above (doi: [10.1162/IMAG.a.1116](ht
 > language comprehension.* Scientific Data 8: 250.
 
 <!-- TREE_END -->
+<!-- TREE_END -->
 <!-- TREE_START -->
 ```
 .
 ├── AGENTS.md
+├── CITATION.cff
+├── LICENSE
 ├── README.md
 ├── TREE.md
 ├── docs
@@ -119,6 +122,6 @@ If you use this code, please cite the paper above (doi: [10.1162/IMAG.a.1116](ht
         ├── pattern_cluster.py
         └── result2md.py
 
-6 directories, 51 files
+6 directories, 53 files
 ```
 <!-- TREE_END -->
