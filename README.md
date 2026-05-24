@@ -1,25 +1,63 @@
 # Context modulates brain state dynamics and behavioral responses during narrative comprehension
 
-This repository contains the code for
+Code, methodological notes, and figure notebooks for:
 
-Yibei Chen, Zaid Zada, Samuel A. Nastase, F. Gregory Ashby, Satrajit S. Ghosh; Context modulates brain state dynamics and behavioral responses during narrative comprehension. _Imaging Neuroscience_ 2026; 4 IMAG.a.1116. doi: [https://doi.org/10.1162/IMAG.a.1116](https://doi.org/10.1162/IMAG.a.1116)
+> Yibei Chen, Zaid Zada, Samuel A. Nastase, F. Gregory Ashby, Satrajit S. Ghosh; Context modulates brain state dynamics and behavioral responses during narrative comprehension. _Imaging Neuroscience_ 2026; 4 IMAG.a.1116. doi: [https://doi.org/10.1162/IMAG.a.1116](https://doi.org/10.1162/IMAG.a.1116)
 
-<!-- TREE_END -->
-<!-- TREE_END -->
-<!-- TREE_END -->
-<!-- TREE_END -->
-<!-- TREE_END -->
-<!-- TREE_END -->
-<!-- TREE_END -->
-<!-- TREE_END -->
-<!-- TREE_END -->
-<!-- TREE_END -->
-<!-- TREE_END -->
-<!-- TREE_END -->
-<!-- TREE_END -->
-<!-- TREE_END -->
-<!-- TREE_END -->
-<!-- TREE_END -->
+## Overview
+
+Two groups of listeners heard the same audio recording of J.D. Salinger's
+*Pretty Mouth and Green My Eyes*, preceded by different short framing
+paragraphs — one priming an *affair* interpretation, one priming a
+*paranoia* interpretation. We fit Hidden Markov Models to Kong-2022
+17-network time series to identify recurring brain states, clustered them
+across model sizes to find stable state patterns, and used Bayesian
+mixed-effects logistic regression to test how context modulates the
+coupling between brain-state occupancy and stimulus content.
+
+## Data and code
+
+| Resource | Location |
+|---|---|
+| Raw fMRI (source dataset) | Hasson-lab `narratives` via DataLad: <https://datasets.datalad.org/?dir=/labs/hasson/narratives> |
+| Derived outputs (HMM fits, clusters, GLMM results) | OSF — *DOI added at archive time* |
+| Code (this repo, frozen) | Tag `v1.0-paper-final`; Zenodo archive — *DOI added at archive time* |
+
+## Repository layout
+
+- `script/` — numbered analysis pipeline (postprocessing → HMM → clustering → GLMM).
+- `notebooks/` — figure notebooks (`figure1.ipynb` … `figure5.ipynb`), plus `*_RR_*` Review-&-Revision variants.
+- `results/` — auto-generated statistical tables.
+- `docs/` — methodological notes (three-scope GLMM design, consensus-pattern audit).
+- `data/` — atlas files and subject ID lists.
+
+## Reproducing the analysis
+
+1. Set up the environment:
+   ```bash
+   conda env create -f environment.yml
+   conda activate prettymouth
+   ```
+2. Fetch the raw fMRI data via DataLad from the source above.
+3. Run the pipeline in numerical order (`01_postproc` → `09_brain_content_glmm`).
+   HMM and GLMM steps are SLURM array jobs; see `AGENTS.md` for commands
+   and the full data-flow description.
+
+## For AI coding agents
+
+If you are an AI coding agent (Claude Code, Codex, Cursor, …) working in
+this repository, read [`AGENTS.md`](AGENTS.md) before making changes. It
+documents the frozen-pipeline boundaries, known gotchas, and naming
+conventions used throughout.
+
+## Citation
+
+If you use this code, please cite the paper above (doi: [10.1162/IMAG.a.1116](https://doi.org/10.1162/IMAG.a.1116)) and the source dataset:
+
+> Nastase SA, Liu Y-F, Hillman H, Zadbood A, Hasson U, et al. (2021).
+> *The "Narratives" fMRI dataset for evaluating models of naturalistic
+> language comprehension.* Scientific Data 8: 250.
+
 <!-- TREE_START -->
 ```
 .
@@ -28,21 +66,21 @@ Yibei Chen, Zaid Zada, Samuel A. Nastase, F. Gregory Ashby, Satrajit S. Ghosh; C
 ├── environment.yml
 ├── generate_tree.sh
 ├── notebooks
-│   ├── RR_figure5_supplement.ipynb
-│   ├── behav.ipynb
-│   ├── figure1.ipynb
-│   ├── figure2.ipynb
-│   ├── figure3.ipynb
-│   ├── figure4.ipynb
-│   ├── figure4_RR.ipynb
-│   └── figure5.ipynb
+│   ├── RR_figure5_supplement.ipynb
+│   ├── behav.ipynb
+│   ├── figure1.ipynb
+│   ├── figure2.ipynb
+│   ├── figure3.ipynb
+│   ├── figure4.ipynb
+│   ├── figure4_RR.ipynb
+│   └── figure5.ipynb
 ├── results
-│   ├── behavioral_content_analysis.md
-│   ├── behavioral_content_analysis_supplement.md
-│   ├── cluster1_combined_2states_deviation_th080.md
-│   ├── cluster2_combined_7states_deviation_th080.md
-│   ├── cluster3_combined_2states_deviation_th080.md
-│   └── cluster4_combined_6states_deviation_th080.md
+│   ├── behavioral_content_analysis.md
+│   ├── behavioral_content_analysis_supplement.md
+│   ├── cluster1_combined_2states_deviation_th080.md
+│   ├── cluster2_combined_7states_deviation_th080.md
+│   ├── cluster3_combined_2states_deviation_th080.md
+│   └── cluster4_combined_6states_deviation_th080.md
 └── script
     ├── 01_postproc.py
     ├── 01_postproc.sh
