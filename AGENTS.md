@@ -13,7 +13,7 @@ This codebase backs:
 > narrative comprehension. *Imaging Neuroscience* 2026; 4 IMAG.a.1116.
 > doi: [https://doi.org/10.1162/IMAG.a.1116](https://doi.org/10.1162/IMAG.a.1116)
 
-The paper is accepted and published. The repo is tagged at `v1.0-paper-final`.
+The paper is accepted and published. The repo is tagged at `v1.0-published`.
 **Do not refit HMMs, recluster, change the atlas, or rerun the GLMM pipeline
 without explicit user instruction** — the published figures depend on the
 exact pipeline frozen at that tag. Read/explain tasks are always fine;
@@ -113,10 +113,11 @@ Full matrix in [`docs/glmm_three_scope_design.md`](docs/glmm_three_scope_design.
 
 ## Data organization
 
-- **Input data**: `/orcd/scratch/bcs/001/yibei/prettymouth/` (BIDS).
+- **Input data**: `/orcd/data/satra/001/users/yibei/prettymouth/` (BIDS).
+  Originally on HPC scratch (`/orcd/scratch/bcs/001/yibei/prettymouth/`); moved to lab storage post-closure to avoid scratch eviction.
 - **Parcellation atlases**: `data/`.
 - **Subject lists**: `data/affair_ids.txt`, `data/paranoia_ids.txt`.
-- **Outputs**: `output_RR/` (HPC scratch), with subdirs per step.
+- **Outputs**: `/orcd/data/satra/001/users/yibei/prettymouth/output_RR/` (one subdir per step). Archived on OSF for citation/replication: [osf.io/7aqth](https://osf.io/7aqth/) — 5 tarballs + per-file sha256 manifest + directory-to-script provenance map.
 
 ## Agent guardrails — quick reference
 

@@ -20,7 +20,7 @@ coupling between brain-state occupancy and stimulus content.
 | Resource | Location |
 |---|---|
 | Raw fMRI (source dataset) | Hasson-lab `narratives` via DataLad: <https://datasets.datalad.org/?dir=/labs/hasson/narratives> |
-| Derived outputs (HMM fits, clusters, GLMM results) | OSF — *DOI added at archive time* |
+| Derived outputs (HMM fits, clusters, GLMM results) | OSF project [osf.io/7aqth](https://osf.io/7aqth/) — 5 tarballs (6.3 GB) + provenance docs (`OUTPUT_MAP.md`, `REPRODUCING.md`, `MANIFEST_sha256.txt`) |
 | Code (this repo, frozen) | Tag [`v1.0-published`](https://github.com/yibeichan/prettymouth/releases/tag/v1.0-published) — Zenodo concept DOI [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20369772.svg)](https://doi.org/10.5281/zenodo.20369772) (cite this), latest version [![DOI](https://zenodo.org/badge/817865145.svg)](https://zenodo.org/badge/latestdoi/817865145) (auto-updates) |
 
 ## Repository layout
@@ -59,6 +59,8 @@ If you use this code, please cite the paper above (doi: [10.1162/IMAG.a.1116](ht
 > language comprehension.* Scientific Data 8: 250.
 
 Code archive — Zenodo concept DOI: [10.5281/zenodo.20369772](https://doi.org/10.5281/zenodo.20369772) (cite this; resolves to the most recent version). The v1.0-published snapshot used in the paper has version DOI [10.5281/zenodo.20369773](https://doi.org/10.5281/zenodo.20369773). Machine-readable metadata is in [`CITATION.cff`](CITATION.cff).
+
+Derived data archive — OSF project [osf.io/7aqth](https://osf.io/7aqth/) (CC-BY-4.0). Contains all `output_RR/` derivatives (preprocessed BOLD, parcel timeseries, HMM fits, clustering, GLMM results) as 5 tarballs plus per-file sha256 manifest and a directory-to-script provenance map pinned to `v1.0-published`.
 
 <!-- TREE_END -->
 <!-- TREE_END -->
