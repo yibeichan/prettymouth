@@ -113,11 +113,12 @@ Full matrix in [`docs/glmm_three_scope_design.md`](docs/glmm_three_scope_design.
 
 ## Data organization
 
-- **Input data**: `/orcd/data/satra/001/users/yibei/prettymouth/` (BIDS).
-  Originally on HPC scratch (`/orcd/scratch/bcs/001/yibei/prettymouth/`); moved to lab storage post-closure to avoid scratch eviction.
-- **Parcellation atlases**: `data/`.
-- **Subject lists**: `data/affair_ids.txt`, `data/paranoia_ids.txt`.
-- **Outputs**: `/orcd/data/satra/001/users/yibei/prettymouth/output_RR/` (one subdir per step). Archived on OSF for citation/replication: [osf.io/7aqth](https://osf.io/7aqth/) — 5 tarballs + per-file sha256 manifest + directory-to-script provenance map.
+- **Input data (raw BIDS fMRI)**: Hasson-lab `narratives` dataset on DataLad — <https://datasets.datalad.org/?dir=/labs/hasson/narratives>. Not redistributed in this repo. Subjects used = the 38 in `data/affair_ids.txt` + `data/paranoia_ids.txt`.
+- **Parcellation atlases**: `data/` (in repo).
+- **Subject lists**: `data/affair_ids.txt`, `data/paranoia_ids.txt` (in repo).
+- **Outputs**: `output_RR/` (one subdir per step). The frozen version-of-record outputs are archived on OSF for citation and replication: [osf.io/7aqth](https://osf.io/7aqth/) — 5 tarballs + per-file sha256 manifest + directory-to-script provenance map. See [`OUTPUT_MAP.md`](https://osf.io/7aqth/) on the OSF project.
+
+**Note on hard-coded paths in scripts.** The frozen `script/*.py` and `script/*.sh` files at tag `v1.0-published` contain absolute paths from the original HPC environment that this pipeline ran in. Anyone re-running the pipeline elsewhere should override input/output paths via the scripts' CLI arguments or environment variables — do not edit the frozen scripts in place. Paths in this AGENTS.md guide are deliberately repo-relative.
 
 ## Agent guardrails — quick reference
 

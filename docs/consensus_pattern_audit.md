@@ -90,7 +90,7 @@ The most concerning issue is clusters with 0% frequency networks in consensus - 
 
 ## Files Generated
 
-All analysis outputs are in: `/orcd/scratch/bcs/001/yibei/prettymouth/output_RR/07_RR_individual_states/th_080/`
+All analysis outputs are under `output_RR/07_RR_individual_states/th_080/` (relative to the pipeline's output root; archived on OSF at [osf.io/7aqth](https://osf.io/7aqth/)).
 
 - Individual cluster visualizations: `cluster{N}_individual_states_analysis.png`
 - Detailed comparisons: `cluster{N}_consensus_comparison.csv`
