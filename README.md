@@ -52,15 +52,26 @@ conventions used throughout.
 
 ## Citation
 
-If you use this code, please cite the paper above (doi: [10.1162/IMAG.a.1116](https://doi.org/10.1162/IMAG.a.1116)), the source dataset, and the code archive:
+When you use the code, the derived outputs, or the published findings, cite **the paper**. The GitHub repository, Zenodo code archive, and OSF data archive are all artefacts *of* this paper — linked by the version-of-record tag `v1.0-published` (commit `5d5d445`) — not separate things to cite.
+
+> Chen Y, Zada Z, Nastase SA, Ashby FG, Ghosh SS. *Context modulates brain state dynamics and behavioral responses during narrative comprehension.* Imaging Neuroscience 2026; 4: IMAG.a.1116. [doi:10.1162/IMAG.a.1116](https://doi.org/10.1162/IMAG.a.1116).
+
+This paper's artefact cluster:
+
+| Artefact | Locator |
+|---|---|
+| Paper of record | [10.1162/IMAG.a.1116](https://doi.org/10.1162/IMAG.a.1116) |
+| Code (this repo) | [github.com/yibeichan/prettymouth @ `v1.0-published`](https://github.com/yibeichan/prettymouth/releases/tag/v1.0-published) |
+| Code archive (Zenodo, concept DOI) | [10.5281/zenodo.20369772](https://doi.org/10.5281/zenodo.20369772) (v1.0 snapshot: [10.5281/zenodo.20369773](https://doi.org/10.5281/zenodo.20369773)) |
+| Derived data archive (OSF, CC-BY-4.0) | [osf.io/7aqth](https://osf.io/7aqth/) |
+
+Machine-readable metadata for both the code and the paper of record is in [`CITATION.cff`](CITATION.cff).
+
+You should **also** cite the source raw fMRI dataset (prior work by another group):
 
 > Nastase SA, Liu Y-F, Hillman H, Zadbood A, Hasson U, et al. (2021).
 > *The "Narratives" fMRI dataset for evaluating models of naturalistic
 > language comprehension.* Scientific Data 8: 250.
-
-Code archive — Zenodo concept DOI: [10.5281/zenodo.20369772](https://doi.org/10.5281/zenodo.20369772) (cite this; resolves to the most recent version). The v1.0-published snapshot used in the paper has version DOI [10.5281/zenodo.20369773](https://doi.org/10.5281/zenodo.20369773). Machine-readable metadata is in [`CITATION.cff`](CITATION.cff).
-
-Derived data archive — OSF project [osf.io/7aqth](https://osf.io/7aqth/) (CC-BY-4.0). Contains all `output_RR/` derivatives (preprocessed BOLD, parcel timeseries, HMM fits, clustering, GLMM results) as 5 tarballs plus per-file sha256 manifest and a directory-to-script provenance map pinned to `v1.0-published`.
 
 <!-- TREE_END -->
 <!-- TREE_END -->
