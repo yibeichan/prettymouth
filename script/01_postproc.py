@@ -144,13 +144,17 @@ if __name__ == "__main__":
 
     # Setup directories
     scratch_dir = os.getenv("SCRATCH_DIR")
+    if not scratch_dir:
+        raise EnvironmentError("SCRATCH_DIR environment variable is not set (see .env.example).")
     data_dir = os.path.join(scratch_dir, "data")
     output_dir = os.path.join(scratch_dir, "output_RR")
     save_dir = os.path.join(output_dir, f"01_postproc_{args.res}")
     os.makedirs(save_dir, exist_ok=True)
 
     # Construct file path
-    fmriprep_data = "/orcd/scratch/bcs/001/yibei/prettymouth_babs/prettymouth_fmriprep/prettymouth_output/"
+    fmriprep_data = os.getenv("FMRIPREP_DIR")
+    if not fmriprep_data:
+        raise EnvironmentError("FMRIPREP_DIR environment variable is not set (see .env.example).")
     task_file = os.path.join(
         fmriprep_data,
         f"{args.sub_id}_fmriprep-24-1-0/fmriprep/{args.sub_id}/func/"

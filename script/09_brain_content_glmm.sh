@@ -15,6 +15,11 @@
 source ~/.bashrc  # or source /etc/profile.d/conda.sh
 micromamba activate prettymouth
 
+# Load SCRATCH_DIR from the repo's .env (if present)
+_REPO_ROOT="$(cd -- "${SLURM_SUBMIT_DIR:-$(dirname -- "${BASH_SOURCE[0]}")}" && cd "$(git rev-parse --show-toplevel 2>/dev/null || echo .)" && pwd)"
+[ -f "${_REPO_ROOT}/.env" ] && { set -a; source "${_REPO_ROOT}/.env"; set +a; }
+: "${SCRATCH_DIR:?set SCRATCH_DIR in .env}"
+
 idx=$SLURM_ARRAY_TASK_ID  # SLURM arrays are 0-indexed
 num_clusters=5
 num_datatypes=3  # combined, paired, balanced
@@ -45,7 +50,7 @@ get_model_pattern() {
     local thresh_fmt=$(printf "%.2f" $threshold | tr -d '.')
 
     # Base path for cluster directories
-    local base_path="/orcd/scratch/bcs/001/yibei/prettymouth/output_RR/07_map_cluster2stateseq"
+    local base_path="${SCRATCH_DIR}/output_RR/07_map_cluster2stateseq"
 
     # Find directories matching the pattern for this cluster
     # Pattern: th_{threshold}_{data_type}_*states_cluster{cluster_id}

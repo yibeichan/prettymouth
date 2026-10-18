@@ -2,16 +2,17 @@
 Test script to regenerate a few cluster plots with updated layout.
 """
 import sys
-sys.path.insert(0, '/orcd/home/002/yibei/prettymouth/script')
-
 from pathlib import Path
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+
 import os
 from dotenv import load_dotenv
 import json
 
 # Import the plotting function
 from script.utils.pattern_cluster import *
-exec(open('/orcd/home/002/yibei/prettymouth/script/07_RR_individual_states.py').read())
+exec(open(SCRIPT_DIR / '07_RR_individual_states.py').read())
 
 # Setup paths
 load_dotenv()
