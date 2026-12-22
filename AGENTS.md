@@ -63,7 +63,7 @@ Full matrix in [`docs/glmm_three_scope_design.md`](docs/glmm_three_scope_design.
 
 ## ⚠️ Known gotchas (read before editing)
 
-1. **HMM random-seed propagation.** Fixed in commit `e4918e2` (2025-09-18).
+1. **HMM random-seed propagation.** Fixed in commit `c20c77e` (2025-09-18).
    The EM `random_state` was varied across parallel attempts, but **mean**
    initializations were silently identical because the seed wasn't
    propagated into the mean-init code. Symptom: multi-init runs appeared

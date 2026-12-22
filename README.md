@@ -52,7 +52,7 @@ conventions used throughout.
 
 ## Citation
 
-When you use the code, the derived outputs, or the published findings, cite **the paper**. The GitHub repository, Zenodo code archive, and OSF data archive are all artefacts *of* this paper — linked by the version-of-record tag `v1.0-published` (commit `5d5d445`) — not separate things to cite.
+When you use the code, the derived outputs, or the published findings, cite **the paper**. The GitHub repository, Zenodo code archive, and OSF data archive are all artefacts *of* this paper — linked by the version-of-record tag `v1.0-published` (commit `70510f2`) — not separate things to cite.
 
 > Chen Y, Zada Z, Nastase SA, Ashby FG, Ghosh SS. *Context modulates brain state dynamics and behavioral responses during narrative comprehension.* Imaging Neuroscience 2026; 4: IMAG.a.1116. [doi:10.1162/IMAG.a.1116](https://doi.org/10.1162/IMAG.a.1116).
 
